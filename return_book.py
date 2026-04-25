@@ -22,9 +22,10 @@ def return_book():
     days = int(days)
 
     # Fine is being calcualted here:- 
-    if days >14:
-        fine = (days-14) * 10
-
+    fine = 0 
+    if days > 14:
+        fine = (days - 14) * 10
+  
     if fine > 0:
         print(f"Total FINE to be paid: Rs {fine}")
     else:
